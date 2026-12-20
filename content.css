@@ -1,0 +1,71 @@
+.bu-card {
+  position: relative;
+}
+
+.bu-btn {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 5;
+  padding: 4px 10px;
+  border: 1px solid #c00;
+  border-radius: 4px;
+  background: #fff;
+  color: #c00;
+  font: 600 12px/1.4 system-ui, sans-serif;
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+.bu-btn:hover {
+  opacity: 1;
+  background: #fee;
+}
+
+.bu-btn--marked {
+  background: #c00;
+  color: #fff;
+}
+
+.bu-btn--marked:hover {
+  background: #a00;
+}
+
+.bu-btn--floating {
+  position: fixed;
+  top: auto;
+  left: auto;
+  bottom: 20px;
+  right: 20px;
+  z-index: 2147483647;
+  padding: 8px 14px;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* Marked: dim everything in the card except the button. */
+.bu-marked {
+  outline: 2px solid #c00;
+  outline-offset: -2px;
+}
+
+.bu-marked > :not(.bu-btn) {
+  opacity: 0.3;
+  filter: grayscale(1);
+}
+
+.bu-hidden {
+  display: none !important;
+}
+
+/* Marked map pins: dimmed and not clickable. */
+.bu-pin-marked {
+  opacity: 0.25;
+  filter: grayscale(1);
+  pointer-events: none;
+}
+
+.bu-pin-marked,
+.bu-pin-marked * {
+  cursor: default;
+}

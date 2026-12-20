@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Booking.com Undesirable Listings",
+  "version": "1.1.0",
+  "description": "Mark Booking.com properties as undesirable so they are dimmed or hidden in search results and on the map, synced through the browser's sync where it supports that.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2aGaqPmEa5oGt1V0lzxLb/wuKP4SfM10txmpwgtzzAoK1YJCBtNwPBdMkzKSzvIzpPZoukB30Yg5LsH3XaWsiTcgG5oIPBArRfKw/mo8t4ADojpA3H+VzlMPrtikp9T9uP5C8Tbj/4CAk7XFQEfptSY7HKrm+cnLWImjoDLUuv5Sq/1y9IEa4VmxYHPvlT/jiE0gZXZwqAvrlFy4GCAdrup6edC3XoRIHvlr/D2e6peRoYYmr3taGkBPQPQ6Oh0dKxHHpNLjuoQvB2DRuQ1+DjenjEWA3iLbtmBaAYnip7UsyIosZQzVtHlT3WIMAUox3aEBOhobwhOObR25P/svkQIDAQAB",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.booking.com/*"
+      ],
+      "js": [
+        "shared.js",
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Undesirable listings",
+    "default_popup": "popup.html"
+  }
+}

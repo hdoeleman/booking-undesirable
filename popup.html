@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Undesirable listings</title>
+  <style>
+    body { width: 340px; margin: 0; padding: 12px; font: 13px/1.4 system-ui, sans-serif; color: #222; }
+    h1 { font-size: 15px; margin: 0 0 10px; }
+    label { display: flex; gap: 6px; align-items: center; margin-bottom: 10px; cursor: pointer; }
+    #count { color: #666; margin-bottom: 6px; }
+    ul { list-style: none; margin: 0; padding: 0; max-height: 340px; overflow-y: auto; border-top: 1px solid #ddd; }
+    li { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid #eee; }
+    li a { flex: 1; color: #006ce4; text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    li a:hover { text-decoration: underline; }
+    li button, #clear { border: 1px solid #ccc; background: #fff; border-radius: 4px; cursor: pointer; padding: 2px 8px; }
+    li button:hover, #clear:hover { background: #f3f3f3; }
+    #clear { margin-top: 10px; color: #c00; border-color: #c00; }
+    .empty { color: #888; padding: 8px 0; }
+  </style>
+</head>
+<body>
+  <h1>Undesirable listings</h1>
+  <label><input type="checkbox" id="hide"> Hide marked listings in search results and on the map (otherwise dimmed)</label>
+  <div id="count"></div>
+  <ul id="list"></ul>
+  <button id="clear" hidden>Remove all</button>
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
